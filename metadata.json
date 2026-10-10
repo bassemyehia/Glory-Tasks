@@ -1,0 +1,6 @@
+{
+  "name": "GloryTasks — Encrypted Focus Planner",
+  "description": "Minimalist encrypted to-do manager with recurring tasks, priority sorting, multi-device cloud sync, offline PWA support, reminders, and quick widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
